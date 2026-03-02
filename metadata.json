@@ -1,0 +1,7 @@
+{
+  "name": "Al-Quran Al-Kareem",
+  "description": "A comprehensive Quran application with Urdu translation, audio recitation, prayer times, Qibla direction, and daily Hadith.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
